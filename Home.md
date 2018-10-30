@@ -9,3 +9,7 @@ https://arxiv.org/abs/1705.07830
 https://einstein.ai/static/images/pages/research/seq2sql/seq2sql.pdf
 ### Generating SQL queries from Natural Language
 https://web.stanford.edu/class/cs224n/reports/6907018.pdf
+### A Survey of Available Corpora for Building Data-Driven Dialogue Systems
+https://arxiv.org/abs/1512.05742
+### Deep Reinforcement Learning for Dialogue Generation
+https://arxiv.org/abs/1606.01541
